@@ -1,5 +1,5 @@
-from register_incident import AEGIS,register_incident
-
+from register_incident import register_incident
+from classify_severity import Classify_Sev
 while True:
     try:
         incidents = int(input("Enter number of incidents:"))
@@ -9,7 +9,7 @@ while True:
     except ValueError:
         print("Invalid! Please enter valid number of incidents")
 
-i1 = AEGIS()
+i1 = Classify_Sev()
 
 print(f"Number of incidents:{incidents}")
 severities = ["Low","Medium","High","Critical"]
@@ -32,5 +32,5 @@ for i in range(incidents):
         print("Invalid severity!")
     descript = register_incident("Enter Description: ")
     i1.store_incident(inc_id,inc_type,location,severity,descript)
-
+i1.classify_severity()
 i1.registered()
