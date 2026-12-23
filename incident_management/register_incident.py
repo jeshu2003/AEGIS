@@ -19,7 +19,7 @@ class AEGIS:
             print(f"\nINCIDENT {index}")
             print("-" * 45)
             for key,value in incident.items():
-                print(f"{key:<15}:{value}")
+                print(f"{key:<15}: {value}")
         print("\n"+ "=" *45)
         print(f"Total Incidents: {len(self.incidents)}")
         print("=" * 45)
@@ -29,7 +29,6 @@ def register_incident(prompt):
         if value:
             return value
         print("Enter a valid value")
-
 
 if __name__ == "__main__":
     i1 = AEGIS()
