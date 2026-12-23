@@ -1,5 +1,5 @@
-from search_incident import SearchIncident
 from register_incident import register_incident
+from update_incident_status import UpdateIncident
 while True:
     try:
         incidents = int(input("Enter number of incidents:"))
@@ -9,7 +9,7 @@ while True:
     except ValueError:
         print("Invalid! Please enter valid number of incidents")
 
-i1 = SearchIncident()
+i1 = UpdateIncident()
 
 print(f"Number of incidents:{incidents}")
 severities = ["Low","Medium","High","Critical"]
@@ -34,4 +34,7 @@ for i in range(incidents):
     i1.store_incident(inc_id,inc_type,location,severity,descript)
 i1.classify_severity()
 i1.registered()
+i1.search_incident()
+i1.update_status()
+print("\nUpdated Incident Record:")
 i1.search_incident()
